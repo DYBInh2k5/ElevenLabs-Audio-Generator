@@ -1,0 +1,27 @@
+# Environment variables - KHÔNG commit lên git
+.env
+.env.local
+.env.*.local
+
+# Output files (file audio tạo ra)
+output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# pip target install
+C:/pylibs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
